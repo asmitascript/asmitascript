@@ -72,6 +72,31 @@ Currently learning, experimenting, and contributing to the developer community.
 
 ---
 
+\<!-- Profile Banner -->
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=190&section=header&text=Asmita%20Chowdhury&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Building%20and%20Learning&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,50:1e293b,100:334155\&height=190\&section=header\&text=Asmita%20Chowdhury\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Building%20and%20Learning\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
+
+\<!-- Typing Animation -->
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Backend+Engineering+Enthusiast;Exploring+AI+%26+Open+Source;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=19\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;Backend+Engineering+Enthusiast;Exploring+AI+%26+Open+Source;Always+Learning.+Always+Building)." alt="Typing SVG" /> \</p>
+
+\<!-- Social Links -->
+
+\<p align="center">   \<a href="[https://github.com/asmitascript](https://github.com/asmitascript)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<!-- GitHub Achievements -->
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=asmitascript&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=asmitascript\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" />
+\</p>
+
+\<!-- GitHub Contribution Activity -->
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=asmitascript&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=asmitascript\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+
 ## 🚀 Featured Projects
 
 ### 1. MyInterviewer — AI-Powered Mock Interview Platform
