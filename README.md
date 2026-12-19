@@ -121,7 +121,7 @@ A full-stack travel platform where users can discover, create, and review travel
 ## 🤝 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asmitascript)
-[![LinedIn](https://img.shields.io/badge/LinedIn-181717?style=for-the-badge&logo=linedin&logoColor=white)](https://www.linkedin.com/in/asmitachowdhury-)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asmitachowdhury-)
 
 ---
 
