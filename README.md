@@ -97,16 +97,6 @@ A full-stack travel platform where users can discover, create, and review travel
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asmitascript&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asmitascript&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=asmitascript&theme=tokyonight&hide_border=true)
-
----
-
 ## 🌱 Currently Exploring
 
 - Advanced DSA and problem solving
