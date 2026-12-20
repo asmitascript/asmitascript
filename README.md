@@ -93,7 +93,7 @@ A full-stack travel platform where users can discover, create, and review travel
 - Admin dashboard and moderation features.
 - Built with MongoDB, Express, React and Node.js.
 
-[Repository](https://github.com/asmitascript/Voyago) · [Live Demo](https://voyago-qjwa.onrender.com/)
+[Repository](https://github.com/asmitascript/Voyago) · [Live Demo](https://voyago-7xi5.onrender.com/)
 
 ---
 
